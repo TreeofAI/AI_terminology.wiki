@@ -1,4 +1,4 @@
-![enter description here](https://www.github.com/sharmer156/xiaoshujiangimg/raw/master/小书匠/1538060975996.png)
+
 Welcome to the AI_terminology wiki!
 # 算法或理论	用到的数学知识点
 1. 贝叶斯分类器	随机变量，贝叶斯公式，随机变量独立性, 正态分布, 最大似然估计
@@ -22,3 +22,4 @@ Welcome to the AI_terminology wiki!
 1. 贝叶斯网络	条件概率，贝叶斯公式，图
 1. VC 维	Hoeffding 不等式
 ***
+![enter description here](https://www.github.com/sharmer156/xiaoshujiangimg/raw/master/小书匠/1538060975996.png)
