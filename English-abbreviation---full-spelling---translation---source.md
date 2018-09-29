@@ -1,12 +1,16 @@
+https://en.wikipedia.org/wiki/Category:Artificial_intelligence
+https://zh.wikipedia.org/wiki/Category:%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD
+
 ## A
 * Adaptive Resonance Theory/ART	自适应谐振理论	https://en.wikipedia.org/wiki/Adaptive_resonance_theory
-* Area Under ROC Curve/AUC	Roc 曲线下面积	[1]
-* Artificial General Intelligence/AGI	通用人工智能	[1]
-* Artificial Intelligence/AI	人工智能	[1] / [2] / [3]
-* Automatic speech recognition/ASR	自动语音识别	[1]
-
+* Area Under ROC Curve/AUC	Roc 曲线下面积	https://en.wikipedia.org/wiki/Receiver_operating_characteristic#ROC_space
+* Artificial General Intelligence/AGI	通用人工智能 https://en.wikipedia.org/wiki/Artificial_general_intelligence，https://zh.wikipedia.org/wiki/%E5%BC%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7
+* Artificial Intelligence/AI	人工智能	https://en.wikipedia.org/wiki/Artificial_intelligence
+* Automatic speech recognition/ASR	自动语音识别 https://en.wikipedia.org/wiki/Speech_recognition	
+https://en.wikipedia.org/wiki/List_of_speech_recognition_software（语音识别软件-英文类）
 ## B
 Batch Normalization/BN	批次归一化	[1]
+
 ## I
 ### ILSVRC
 ImageNet Large Scale Visual Recognition Challenge 
